@@ -1,0 +1,239 @@
+.section {
+  background: #f8fafc;
+  padding: 4rem 0 3rem;
+  overflow: hidden;
+  position: relative;
+}
+
+.watermark {
+  position: absolute;
+  top: -1.5rem;
+  right: -1vw;
+  font-family: var(--font-sans-en);
+  font-size: clamp(5rem, 10vw, 11rem);
+  font-weight: 900;
+  letter-spacing: -0.04em;
+  color: #eef2f7;
+  pointer-events: none;
+  user-select: none;
+  line-height: 1;
+  z-index: 0;
+}
+
+.headingRow {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+}
+
+.header {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  align-items: start;
+  margin-bottom: 2rem;
+  padding: 0 2.5rem;
+}
+
+.headerLeft {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.label {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-family: var(--font-sans-en);
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #64748b;
+}
+
+.labelLine {
+  display: block;
+  width: 2.5rem;
+  height: 1px;
+  background-color: #94a3b8;
+  flex-shrink: 0;
+}
+
+.heading {
+  font-family: var(--font-sans-ja);
+  font-size: clamp(1.8rem, 3vw, 2.6rem);
+  font-weight: 900;
+  color: #0f172a;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+}
+
+.desc {
+  font-family: var(--font-sans-ja);
+  font-size: 0.85rem;
+  line-height: 1.85;
+  color: #475569;
+  align-self: center;
+}
+
+.carouselWrap {
+  overflow: hidden;
+  padding: 0 2.5rem;
+}
+
+.track {
+  display: flex;
+  gap: 20px;
+  will-change: transform;
+  align-items: stretch;
+}
+
+/* ── Card ── */
+.card {
+  flex: 0 0 calc((100% - 2 * 20px) / 3);
+  min-width: 0;
+  background: #fff;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.06), 0 4px 16px rgba(0,0,0,0.07);
+  display: flex;
+  flex-direction: column;
+}
+
+.cardImgWrap {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.cardImg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.4s ease;
+}
+
+.card:hover .cardImg {
+  transform: scale(1.03);
+}
+
+.cardBody {
+  padding: 1.4rem 1.6rem 1.6rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+  flex: 1;
+}
+
+.cardMeta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+.category {
+  font-family: var(--font-sans-ja);
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: #1d3461;
+  background: #e8edf7;
+  border-radius: 999px;
+  padding: 0.2rem 0.65rem;
+}
+
+.client {
+  font-family: var(--font-sans-ja);
+  font-size: 0.7rem;
+  color: #64748b;
+}
+
+.title {
+  font-family: var(--font-sans-ja);
+  font-size: clamp(0.88rem, 1.2vw, 1rem);
+  font-weight: 700;
+  color: #0f172a;
+  line-height: 1.65;
+  letter-spacing: 0.01em;
+  flex: 1;
+}
+
+.more {
+  font-family: var(--font-sans-ja);
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #1d3461;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  margin-top: auto;
+  transition: opacity 0.2s;
+}
+
+.more:hover { opacity: 0.65; }
+
+/* ── Controls ── */
+.controls {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-top: 1.75rem;
+  padding: 0 2.5rem;
+}
+
+.arrows { display: flex; gap: 0.5rem; }
+
+.arrow {
+  width: 2.6rem;
+  height: 2.6rem;
+  border-radius: 50%;
+  border: 1.5px solid #cbd5e1;
+  background: transparent;
+  font-size: 0.9rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #0f172a;
+  transition: border-color 0.2s, background-color 0.2s, color 0.2s;
+}
+
+.arrow:hover:not(:disabled) {
+  border-color: #0f172a;
+  background: #0f172a;
+  color: #fff;
+}
+
+.arrow:disabled { opacity: 0.3; cursor: default; }
+
+.dots { display: flex; gap: 0.4rem; align-items: center; }
+
+.dot {
+  width: 0.45rem;
+  height: 0.45rem;
+  border-radius: 50%;
+  background: #cbd5e1;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  transition: background-color 0.2s, transform 0.2s;
+}
+
+.dotActive { background: #0f172a; transform: scale(1.4); }
+
+@media (max-width: 900px) {
+  .header { grid-template-columns: 1fr; }
+  .card { flex: 0 0 78vw; }
+}
+
+@media (max-width: 640px) {
+  .header { padding: 0 1.25rem; }
+  .carouselWrap { padding: 0 1.25rem; }
+  .controls { padding: 0 1.25rem; }
+  .card { flex: 0 0 85vw; }
+}

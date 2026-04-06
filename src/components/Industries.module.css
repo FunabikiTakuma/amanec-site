@@ -1,0 +1,261 @@
+.section {
+  background: #fff;
+  padding: 4rem 0 3rem;
+  overflow: hidden;
+  position: relative;
+}
+
+.watermark {
+  position: absolute;
+  top: -1.5rem;
+  right: -1vw;
+  font-family: var(--font-sans-en);
+  font-size: clamp(5rem, 10vw, 11rem);
+  font-weight: 900;
+  letter-spacing: -0.04em;
+  color: #f1f5f9;
+  pointer-events: none;
+  user-select: none;
+  line-height: 1;
+  z-index: 0;
+}
+
+/* ── Header ── */
+.header {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  align-items: start;
+  margin-bottom: 2rem;
+  padding: 0 2.5rem;
+}
+
+.headerLeft {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.label {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-family: var(--font-sans-en);
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #64748b;
+}
+
+.labelLine {
+  display: block;
+  width: 2.5rem;
+  height: 1px;
+  background-color: #94a3b8;
+  flex-shrink: 0;
+}
+
+.heading {
+  font-family: var(--font-sans-ja);
+  font-size: clamp(1.8rem, 3vw, 2.6rem);
+  font-weight: 900;
+  color: #0f172a;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+}
+
+.desc {
+  font-family: var(--font-sans-ja);
+  font-size: 0.85rem;
+  line-height: 1.85;
+  color: #475569;
+  align-self: center;
+}
+
+/* ── Carousel ── */
+.carouselWrap {
+  overflow: hidden;
+  padding: 0 2.5rem;
+}
+
+.track {
+  display: flex;
+  gap: 1rem;
+  will-change: transform;
+}
+
+.card {
+  flex: 0 0 calc((100% - 2 * 1rem) / 3);
+  min-width: 0;
+  aspect-ratio: 9 / 11;
+  border-radius: 20px;
+  overflow: hidden;
+  background-color: var(--card-bg, #1a2535);
+  position: relative;
+}
+
+.card::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to top,
+    rgba(0, 0, 0, 0.82) 0%,
+    rgba(0, 0, 0, 0.3) 55%,
+    rgba(0, 0, 0, 0.08) 100%
+  );
+  z-index: 1;
+}
+
+.cardImg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  z-index: 0;
+}
+
+.cardInner {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  padding: 1.75rem 2rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  color: #fff;
+}
+
+.cardTop {
+  display: flex;
+  justify-content: flex-start;
+}
+
+.num {
+  font-family: var(--font-sans-en);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  opacity: 0.55;
+}
+
+.cardBottom {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.enTitle {
+  font-family: var(--font-sans-en);
+  font-size: clamp(2rem, 3.2vw, 3rem);
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -0.02em;
+  color: #fff;
+}
+
+.jaTitle {
+  font-family: var(--font-sans-ja);
+  font-size: 0.82rem;
+  font-weight: 500;
+  opacity: 0.7;
+  letter-spacing: 0.02em;
+}
+
+.cardDesc {
+  font-family: var(--font-sans-ja);
+  font-size: 0.78rem;
+  line-height: 1.7;
+  opacity: 0.8;
+  margin-top: 0.6rem;
+}
+
+.cardLink {
+  font-family: var(--font-sans-ja);
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: #fff;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  margin-top: 0.5rem;
+  width: fit-content;
+  opacity: 0.9;
+}
+
+/* ── Controls ── */
+.controls {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-top: 1.75rem;
+  padding: 0 2.5rem;
+}
+
+.arrows {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.arrow {
+  width: 2.6rem;
+  height: 2.6rem;
+  border-radius: 50%;
+  border: 1.5px solid #cbd5e1;
+  background: transparent;
+  font-size: 0.9rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #0f172a;
+  transition: border-color 0.2s, background-color 0.2s, color 0.2s;
+}
+
+.arrow:hover:not(:disabled) {
+  border-color: #0f172a;
+  background: #0f172a;
+  color: #fff;
+}
+
+.arrow:disabled {
+  opacity: 0.3;
+  cursor: default;
+}
+
+.dots {
+  display: flex;
+  gap: 0.4rem;
+  align-items: center;
+}
+
+.dot {
+  width: 0.45rem;
+  height: 0.45rem;
+  border-radius: 50%;
+  background: #cbd5e1;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  transition: background-color 0.2s, transform 0.2s;
+}
+
+.dotActive {
+  background: #0f172a;
+  transform: scale(1.4);
+}
+
+/* ── Responsive ── */
+@media (max-width: 900px) {
+  .header { grid-template-columns: 1fr; }
+  .card { flex: 0 0 78vw; }
+}
+
+@media (max-width: 640px) {
+  .header { padding: 0 1.25rem; }
+  .carouselWrap { padding: 0 1.25rem; }
+  .controls { padding: 0 1.25rem; }
+  .card { flex: 0 0 85vw; }
+}

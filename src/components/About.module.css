@@ -1,0 +1,228 @@
+.section {
+  border-top: 1px solid #e2e8f0;
+  background: #fff;
+  overflow-x: hidden;
+}
+
+.sectionTop {
+  padding: 6rem 4vw 3.5rem;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: start;
+  position: relative;
+  overflow: hidden;
+}
+
+.sectionTopLeft {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  position: relative;
+  z-index: 1;
+}
+
+.subHeadingRow {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.subHeading {
+  font-family: var(--font-sans-ja);
+  font-size: clamp(1rem, 1.4vw, 1.2rem);
+  font-weight: 700;
+  color: #0f172a;
+  line-height: 1.5;
+  margin-top: 0.5rem;
+}
+
+.subDesc {
+  font-family: var(--font-sans-ja);
+  font-size: 0.85rem;
+  line-height: 1.9;
+  color: #475569;
+  max-width: 480px;
+}
+
+.sectionLabel {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-family: var(--font-sans-en);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #64748b;
+}
+
+.line {
+  display: inline-block;
+  width: 2.5rem;
+  height: 1px;
+  background: #64748b;
+}
+
+.headingRow {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  flex-wrap: wrap;
+}
+
+.ctaBtn {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: #000;
+  text-decoration: none;
+  border-bottom: 1px solid #000;
+  padding-bottom: 1px;
+  transition: opacity 0.2s;
+  white-space: nowrap;
+  display: inline-block;
+  width: fit-content;
+  margin-top: 1rem;
+}
+
+.ctaBtn:hover {
+  opacity: 0.5;
+}
+
+.heading {
+  font-family: var(--font-sans-ja);
+  font-size: clamp(1.8rem, 3vw, 2.6rem);
+  font-weight: 900;
+  color: #0f172a;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  text-decoration: none;
+  transition: opacity 0.2s;
+  display: block;
+}
+
+.heading:hover {
+  opacity: 0.65;
+}
+
+.sectionDesc {
+  font-family: var(--font-sans-ja);
+  font-size: 0.9rem;
+  line-height: 1.9;
+  color: #475569;
+  max-width: 38ch;
+  padding-top: 2.25rem;
+  position: relative;
+  z-index: 1;
+}
+
+.watermark {
+  position: absolute;
+  top: 1rem;
+  right: -1vw;
+  font-family: var(--font-sans-en);
+  font-size: clamp(5rem, 10vw, 11rem);
+  font-weight: 900;
+  letter-spacing: -0.04em;
+  color: #f1f5f9;
+  pointer-events: none;
+  user-select: none;
+  line-height: 1;
+  z-index: 0;
+}
+
+.inner {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  border-top: 1px solid #e2e8f0;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.left {
+  padding: 4rem 2rem;
+  border-right: 1px solid var(--black);
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.ja {
+  font-family: var(--font-serif-ja);
+  font-size: 1rem;
+  line-height: 2.1;
+  font-weight: 400;
+}
+
+.companyInfo {
+  margin-top: 1rem;
+  border-top: 1px solid var(--black);
+  padding-top: 1.5rem;
+}
+
+.infoRow {
+  display: flex;
+  gap: 2rem;
+  padding: 0.75rem 0;
+  border-bottom: 1px solid var(--gray-200);
+  font-family: var(--font-sans-ja);
+  font-size: 0.8rem;
+}
+
+.infoRow dt {
+  min-width: 5rem;
+  font-weight: 700;
+  opacity: 0.5;
+}
+
+.infoRow dd {
+  line-height: 1.6;
+  word-break: break-word;
+}
+
+.right {
+  padding: 4rem 2rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 3rem;
+}
+
+.stat {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.statNum {
+  font-family: var(--font-serif-en);
+  font-size: clamp(4rem, 8vw, 10rem);
+  line-height: 0.85;
+  font-weight: 400;
+}
+
+.statLabel {
+  font-family: var(--font-sans-ja);
+  font-size: 0.75rem;
+  letter-spacing: 0.06em;
+  opacity: 0.5;
+  text-transform: uppercase;
+}
+
+@media (max-width: 768px) {
+  .inner { grid-template-columns: 1fr; }
+  .left { border-right: none; border-bottom: 1px solid var(--black); }
+  .sectionTop { grid-template-columns: 1fr; gap: 1rem; }
+  .watermark { display: none; }
+  .sectionDesc { padding-top: 1rem; }
+}
+
+@media (max-width: 640px) {
+  .sectionTop { padding: 4rem 1.25rem 2.5rem; grid-template-columns: 1fr; }
+  .left, .right { padding: 2.5rem 1.25rem; }
+  .infoRow { gap: 0.75rem; flex-wrap: wrap; }
+  .infoRow dt { min-width: 4rem; }
+  .statNum { font-size: clamp(3rem, 12vw, 5rem); }
+  .subDesc { max-width: 100%; }
+}

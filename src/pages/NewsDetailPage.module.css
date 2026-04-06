@@ -1,0 +1,129 @@
+.page {
+  min-height: 100vh;
+  font-family: var(--font-sans-ja);
+}
+
+/* ── Hero ── */
+.hero {
+  padding: 8rem 4vw 4rem;
+  background: #fff;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.heroInner {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.back {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: #64748b;
+  text-decoration: none;
+  display: inline-block;
+  margin-bottom: 2rem;
+  transition: color 0.2s;
+}
+
+.back:hover {
+  color: #000;
+}
+
+.meta {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1.25rem;
+}
+
+.date {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: #64748b;
+  letter-spacing: 0.04em;
+}
+
+.category {
+  font-family: var(--font-sans-ja);
+  font-size: 0.68rem;
+  font-weight: 700;
+  color: #475569;
+  background: #f1f5f9;
+  padding: 0.2rem 0.65rem;
+  border-radius: 999px;
+}
+
+.title {
+  font-family: var(--font-sans-ja);
+  font-size: clamp(1.5rem, 3vw, 2.2rem);
+  font-weight: 900;
+  color: #0f172a;
+  line-height: 1.4;
+  letter-spacing: -0.02em;
+}
+
+/* ── Article Body ── */
+.articleSection {
+  background: #fff;
+  padding: 4rem 4vw 6rem;
+}
+
+.articleInner {
+  max-width: 800px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 1.8rem;
+}
+
+.paragraph {
+  font-size: 0.95rem;
+  line-height: 2;
+  color: #334155;
+}
+
+.backWrap {
+  margin-top: 2rem;
+  padding-top: 2rem;
+  border-top: 1px solid #e2e8f0;
+}
+
+.backBtn {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: #000;
+  text-decoration: none;
+  border-bottom: 1px solid #000;
+  padding-bottom: 2px;
+  transition: opacity 0.2s;
+}
+
+.backBtn:hover {
+  opacity: 0.5;
+}
+
+/* ── Not Found ── */
+.notFound {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 50vh;
+  gap: 1.5rem;
+  font-size: 0.95rem;
+  color: #64748b;
+}
+
+@media (max-width: 768px) {
+  .hero { padding: 5rem 1.25rem 3rem; }
+  .articleSection { padding: 3rem 1.25rem 5rem; }
+}
+
+@media (max-width: 640px) {
+  .hero { padding: 4rem 1.25rem 3rem; }
+  .articleSection { padding: 3rem 1.25rem 5rem; }
+}
