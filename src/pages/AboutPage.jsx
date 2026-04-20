@@ -2,6 +2,7 @@ import { useEffect, useRef } from 'react'
 import { gsap } from 'gsap'
 import { ScrollTrigger } from 'gsap/ScrollTrigger'
 import styles from './AboutPage.module.css'
+import SEO from '../components/SEO'
 import Nav from '../components/Nav'
 import Contact from '../components/Contact'
 import Footer from '../components/Footer'
@@ -57,6 +58,7 @@ export default function AboutPage() {
 
   return (
     <div className={styles.page}>
+      <SEO title="会社概要" description="合同会社Code Studioの会社概要。岐阜大学発スタートアップとして、地方中小企業・製造業のWeb制作・AI受託・DX支援を行います。" path="/about" />
       <Nav variant="solid" />
 
       {/* ── Hero ── */}

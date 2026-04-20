@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { useNavigate } from 'react-router-dom'
 import styles from './DocumentRequestPage.module.css'
+import SEO from '../components/SEO'
 
 export default function ContactPage() {
   const navigate = useNavigate()
@@ -32,6 +33,7 @@ export default function ContactPage() {
 
   return (
     <div className={styles.page}>
+      <SEO title="お問い合わせ" description="Code Studioへのお問い合わせはこちら。Web制作・AI受託・DX支援に関するご相談を承ります。" path="/contact" />
       <button className={styles.back} onClick={() => navigate(-1)}>← 戻る</button>
 
       <div className={styles.container}>

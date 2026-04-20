@@ -2,6 +2,7 @@ import { useEffect, useRef } from 'react'
 import { gsap } from 'gsap'
 import { ScrollTrigger } from 'gsap/ScrollTrigger'
 import styles from './WorksPage.module.css'
+import SEO from '../components/SEO'
 import Nav from '../components/Nav'
 import Contact from '../components/Contact'
 import Footer from '../components/Footer'
@@ -57,6 +58,7 @@ export default function WorksPage() {
 
   return (
     <div className={styles.page}>
+      <SEO title="制作実績" description="Code Studioの制作実績。岐阜・東海エリアを中心に、ホテル・クリニック・飲食店など様々な業種のWeb制作・AI導入事例をご紹介します。" path="/works" />
       <Nav variant="solid" />
 
       {/* ── Hero ── */}

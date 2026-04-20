@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom'
 import { gsap } from 'gsap'
 import { ScrollTrigger } from 'gsap/ScrollTrigger'
 import styles from './WebProductionPage.module.css'
+import SEO from '../components/SEO'
 import Nav from '../components/Nav'
 import Contact from '../components/Contact'
 import Footer from '../components/Footer'
@@ -160,6 +161,7 @@ export default function WebProductionPage() {
 
   return (
     <div className={styles.page}>
+      <SEO title="Web制作サービス" description="Code StudioのWeb制作サービス。Next.js・React等の最新技術で、集客・採用・ブランディングに強いサイトを適正価格で制作します。" path="/services/web-production" />
       <Nav variant="solid" />
 
       {/* ── Hero ── */}

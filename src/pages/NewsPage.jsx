@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom'
 import { gsap } from 'gsap'
 import { getNews } from '../sanity/client'
 import styles from './NewsPage.module.css'
+import SEO from '../components/SEO'
 import Nav from '../components/Nav'
 import Contact from '../components/Contact'
 import Footer from '../components/Footer'
@@ -52,6 +53,7 @@ export default function NewsPage() {
 
   return (
     <div className={styles.page}>
+      <SEO title="お知らせ" description="合同会社Code Studioからのお知らせ・ブログ。Web制作・AI・DXに関する最新情報を発信しています。" path="/news" />
       <Nav variant="solid" />
 
       {/* ── Hero ── */}

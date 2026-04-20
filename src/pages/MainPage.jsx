@@ -1,3 +1,4 @@
+import SEO from '../components/SEO'
 import Nav from '../components/Nav'
 import Hero from '../components/Hero'
 import Industries from '../components/Industries'
@@ -12,6 +13,7 @@ import Footer from '../components/Footer'
 export default function MainPage() {
   return (
     <>
+      <SEO path="/" />
       <Nav />
       <Hero />
       <Industries />
